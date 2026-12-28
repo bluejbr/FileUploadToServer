@@ -19,7 +19,7 @@ ipconfig
 
 Connect your phone and PC to the same Wi-Fi network, then open:
 
-http://<IPv4-Address>:3000
+http://IPv4:3000
 
 
 Uploaded files are saved to uploads/. If the page does not load on your phone, allow TCP port 3000 for Private networks in Windows Defender Firewall.
